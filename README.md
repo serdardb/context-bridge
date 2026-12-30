@@ -4,8 +4,7 @@
 [![CI](https://github.com/serdardb/context-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/serdardb/context-bridge/actions/workflows/ci.yml)
 [![node](https://img.shields.io/node/v/@serdardb/context-bridge)](https://nodejs.org)
 [![license](https://img.shields.io/npm/l/@serdardb/context-bridge)](LICENSE)
-
-[![Listed on APIProof](https://apiproof.com/badge/listed.svg)](https://apiproof.com/ai-tools/context-bridge/)
+[![Listed on APIProof](https://apiproof.com/badge/listed-small.svg)](https://apiproof.com/ai-tools/context-bridge/)
 
 **Switch agents. Not context.**
 
