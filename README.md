@@ -5,6 +5,8 @@
 [![node](https://img.shields.io/node/v/@serdardb/context-bridge)](https://nodejs.org)
 [![license](https://img.shields.io/npm/l/@serdardb/context-bridge)](LICENSE)
 
+[![Listed on APIProof](https://apiproof.com/badge/listed.svg)](https://apiproof.com/ai-tools/context-bridge/)
+
 **Switch agents. Not context.**
 
 Developers increasingly use multiple coding agents — but switching between them usually means losing conversational context, or manually copying summaries, session IDs and file lists from one tool to the other.
